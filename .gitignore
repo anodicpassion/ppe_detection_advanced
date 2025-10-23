@@ -1,0 +1,9 @@
+.idea
+.venv
+.DS_Store
+__pycache__
+frontend/node_modules
+frontend/.next
+best.pt
+best.onnx
+best.mlpackage
