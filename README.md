@@ -4,6 +4,9 @@ This project implements a real-time Personal Protective Equipment (PPE) detectio
 
 The system is designed for high performance, featuring adjustable speed modes, frame skipping, and optimization for the **OAK-D (DepthAI)** camera for potential integration into edge computing environments.
 
+## Demonstration 
+https://github.com/user-attachments/assets/74877ab3-796d-40e9-b187-abf5dfbf53a1
+
 ## ✨ Features
 
 * **Real-time Detection:** Detects persons and various PPE items (Helmet, Mask, Jacket, Shoes, Goggle) in real-time video streams.
